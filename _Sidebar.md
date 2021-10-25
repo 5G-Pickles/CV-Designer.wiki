@@ -2,6 +2,6 @@
 * [Overview](./Overview)
 * [JavaFX frontend concept](./JavaFX-frontend-concept)
 * [Designer frontend concept](./Designer-frontend-concept)
-* [Used environment](./Used-environment)
+* [Used environments](./Used-environments)
 
 
