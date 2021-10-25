@@ -12,7 +12,7 @@ CV Maker project is a colaborative project which will be developed by the "Pickl
 
 Application will be developed with Java, HTML, CSS & JavaScript. JavaFX will be used for desktop app developement and Google Services and maybe Google Realtime Database (Firebase) or an SQL Databse will be put in place as well.
 
-More info on <b>Features</b> can be found in <a href="https://github.com/5G-Pickles/CV-Designer/wiki/JavaFX-frontend-concept">JavaFX frontend concept</a><br> and <a href="https://github.com/5G-Pickles/CV-Designer/wiki/Designer-frontend-concept">Designer frontend concept</a>
+More info on <b>Features</b> can be found in <a href="https://github.com/5G-Pickles/CV-Designer/wiki/JavaFX-frontend-concept">JavaFX frontend concept</a> and <a href="https://github.com/5G-Pickles/CV-Designer/wiki/Designer-frontend-concept">Designer frontend concept</a>
 Frontend design project can be found on <a href="https://www.figma.com/file/rGEE2PB2GkbRcMxRHoM9ZI/CV-Designer?node-id=0%3A1">Figma</a>
 
 ## Features
@@ -22,7 +22,7 @@ Frontend design project can be found on <a href="https://www.figma.com/file/rGEE
   <li>Provides desktop application which contains a JS-written <b>Designer</b> app within webview which:</li>
   <ol>
     <li>Supports a grid displayed over a sheet of paper (by default in A4 standard)</li>
-    <li>Provides user with ready-to-use objects called panels (each panel will consist of a title and predefined components such as lists, different textfields and     pictureboxes):</li>
+    <li>Provides user with ready-to-use objects called panels (each panel will consist of a title and predefined components such as lists, different textfields and pictureboxes):</li>
     <ul>
       <li>header panel</li>
       <li>CV profile picture panel</li>
