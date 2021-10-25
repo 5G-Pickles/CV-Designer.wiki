@@ -1,7 +1,7 @@
-* https://github.com/5G-Pickles/CV-Designer/wiki
-* https://github.com/5G-Pickles/CV-Designer/wiki/Overview
-* https://github.com/5G-Pickles/CV-Designer/wiki/JavaFX-frontend-concept
-* https://github.com/5G-Pickles/CV-Designer/wiki/Designer-frontend-concept
-* https://github.com/5G-Pickles/CV-Designer/wiki/Used-enviroments
+* [Home](./wiki)
+* [Overview](./Overview)
+* [JavaFX frontend concept](./JavaFX-frontend-concept)
+* [Designer frontend concept](./Designer-frontend-concept)
+* [Used environment](./Used-environment)
 
 
