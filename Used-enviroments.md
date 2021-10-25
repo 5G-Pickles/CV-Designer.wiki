@@ -1,7 +1,7 @@
 <ol>
   <li>
     Used FX frameworks<br>
-    <img src="https://github.com/5G-Pickles/CV-Designer/blob/main/usedFXFrameworks.png" alt="used JavaFX frameworks" height="250" width="250">
+    <img src="https://github.com/5G-Pickles/CV-Designer/blob/main/usedFXFrameworks.png" alt="used JavaFX frameworks" height="157" width="208">
   </li>
   <li><a href="https://search.maven.org/">Maven.org dependencies repository search</a></li>
   <li><a href="https://www.figma.com/">Figma</a></li>
